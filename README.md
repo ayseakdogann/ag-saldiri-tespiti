@@ -1,1 +1,8 @@
-# ag-saldiri-tespiti
+# Ağ Saldırısı Tespiti (BMT426 Görüntü İşleme)
+CICIDS2017 akışları RGB, GAF ve RP görüntülerine dönüştürülüp CNN ve adaptif füzyonla sınıflandırılır.
+
+- .ipynb dosyası: veri hazırlama, görüntü üretimi ve eğitim (Google Colab, T4 GPU)
+- pencere_listesi.csv: her pencerenin sınıfı ve bölümü (eğitim/doğrulama/test)
+- Veri seti: https://www.unb.ca/cic/datasets/ids-2017.html (GeneratedLabelledFlows.zip)
+
+İkili sınıflandırma için eğitim hücresinde IKILI = True yapılır.
